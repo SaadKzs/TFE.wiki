@@ -1,112 +1,120 @@
-# 💡 TFE Ideas — Security Projects (EPHEC 2025)
+# 💡 Idées de TFE – Sécurité Informatique (EPHEC 2025)
 
-This document presents three potential **TFE (Travail de Fin d’Études)** topics focused on **Cybersecurity**.  
-Each project combines technical challenge, originality, and practical demonstration — fully aligned with EPHEC’s TFE expectations.
-
----
-
-## 🔹 Idea 2 — Mini Pentesting Platform: Web Attack Simulation & Defense
-
-### 🎯 Theme
-Ethical Hacking / Web Security (OWASP Top 10)
-
-### 🧩 Problem Statement
-How can we provide a simple, educational platform to simulate and analyze common web vulnerabilities (XSS, SQL Injection, CSRF, etc.) for training and awareness purposes?
-
-### 💡 Objective
-Build a **web-based platform** that allows users to test, exploit, and fix simulated vulnerabilities in a safe environment.
-
-### ⚙️ Implementation
-- **Backend:** Node.js or Python Flask  
-- **Frontend:** Basic web interface (HTML/React)  
-- Simulate common vulnerabilities (XSS, SQLi, etc.)  
-- Add a **logging system** to track all “attacks” (requests, payloads, user info)  
-- Provide a “secured version” with explanations of applied mitigations
-
-### 🧠 Added Value
-- Educational and interactive environment  
-- Helps students and SMEs understand basic security flaws  
-- Combines development, security testing, and documentation
-
-### 💪 Difficulty Level
-🟧 Medium+ — requires understanding of OWASP Top 10 vulnerabilities and web security best practices
+Ce document présente trois idées potentielles de **Travail de Fin d’Études (TFE)** orientées vers la **cybersécurité**.  
+Chaque sujet combine un **défi technique**, une **valeur ajoutée réelle** et une **démonstration pratique** — en accord avec les attentes du TFE à l’EPHEC.
 
 ---
 
-## 🔹 Idea 3 — IoT Network Intrusion Detection & Isolation System
+## 🔹 Idée 2 — Mini-plateforme de pentesting : simulation d’attaques web et défenses
 
-### 🎯 Theme
-Network Security / IoT / Defensive Cybersecurity
+### 🎯 Thème
+Ethical Hacking / Sécurité des applications web (OWASP Top 10)
 
-### 🧩 Problem Statement
-How can we detect and automatically isolate a compromised IoT device in a small local network?
+### 🧩 Problématique
+Comment proposer une plateforme simple et éducative permettant de simuler et d’analyser les vulnérabilités web courantes (XSS, injection SQL, CSRF, etc.) à des fins de formation et de sensibilisation ?
 
-### 💡 Objective
-Design and prototype a **lightweight IDS (Intrusion Detection System)** for home or small business networks integrating IoT devices.
+### 💡 Objectif
+Développer une **plateforme web d’entraînement** qui permet aux utilisateurs de :
+- tester des failles courantes,  
+- comprendre leur fonctionnement,  
+- appliquer des correctifs,  
+- visualiser les attaques via un module de logs.
 
-### ⚙️ Implementation
-- Use **Raspberry Pi** or virtual machines to simulate IoT devices  
-- Sniff traffic (e.g., using **Scapy**, **Suricata**, or **Wireshark**)  
-- Detect anomalies: suspicious IPs, excessive requests, abnormal packet patterns  
-- Automatically isolate the compromised device (via firewall or VLAN)  
-- Optional: small **dashboard** showing alerts in real time
+### ⚙️ Mise en œuvre
+- **Backend :** Node.js ou Python Flask  
+- **Frontend :** interface web simple (HTML/React)  
+- Simulation de failles connues (XSS, SQLi, etc.)  
+- Ajout d’un **système de logs** pour tracer les tentatives d’attaque (requêtes, payloads, IP)  
+- Fournir une version “corrigée” avec explications techniques
 
-### 🧠 Added Value
-- Real-world IoT security concern  
-- Combines network engineering, automation, and monitoring  
-- Demonstrates ability to integrate open-source tools into a working prototype
+### 🧠 Valeur ajoutée
+- Plateforme éducative et interactive  
+- Outil concret de démonstration et de sensibilisation  
+- Combine développement, sécurité et pédagogie
 
-### 💪 Difficulty Level
-🟥 Advanced — networking and scripting knowledge required, but manageable for a motivated student
-
----
-
-## 🔹 Idea 5 — Anti-Phishing Awareness Platform
-
-### 🎯 Theme
-Human Security / Awareness & Education
-
-### 🧩 Problem Statement
-How can we help company employees recognize phishing attempts through a controlled, educational simulation platform?
-
-### 💡 Objective
-Develop an **internal phishing training platform** that sends simulated phishing emails, tracks user interactions, and provides awareness feedback.
-
-### ⚙️ Implementation
-- **Backend:** Node.js or Flask  
-- **Frontend:** Simple dashboard (HTML/React)  
-- Send simulated phishing campaigns to test accounts  
-- Track clicks, logins, and responses  
-- Display statistics and personalized advice  
-- Optional: short awareness quiz after each campaign
-
-### 🧠 Added Value
-- Practical and ethical project that addresses real company issues  
-- Mixes technical development, UX, and social engineering prevention  
-- Useful deliverable that can be reused for training
-
-### 💪 Difficulty Level
-🟨 Medium — mostly development and UI design, plus basic SMTP/email understanding
+### 💪 Niveau de difficulté
+🟧 Moyen+ — nécessite de bonnes bases en développement web et en sécurité (OWASP Top 10)
 
 ---
 
-## 🧭 Summary Table
+## 🔹 Idée 3 — Système de détection et d’isolation d’intrusion dans un réseau IoT
 
-| # | Title | Domain | Complexity | Demo Style | Key Skills |
-|---|--------|---------|-------------|-------------|-------------|
-| 2 | Mini Pentesting Platform | Web / Ethical Hacking | 🟧 Medium+ | Web demo (attacks & fixes) | OWASP, Node/Python, frontend |
-| 3 | IoT IDS & Isolation | Network / IoT | 🟥 Advanced | Real-time alert dashboard | Network, Scapy/Suricata, automation |
-| 5 | Anti-Phishing Platform | Awareness / Education | 🟨 Medium | Email + dashboard | Node/Python, SMTP, UX |
+### 🎯 Thème
+Sécurité réseau / Internet des objets (IoT) / Cybersécurité défensive
+
+### 🧩 Problématique
+Comment détecter et isoler automatiquement un objet connecté compromis dans un petit réseau local ?
+
+### 💡 Objectif
+Concevoir et prototyper un **mini système IDS (Intrusion Detection System)** capable de surveiller le trafic réseau d’appareils IoT et d’isoler ceux dont le comportement devient suspect.
+
+### ⚙️ Mise en œuvre
+- Utilisation de **Raspberry Pi** ou de machines virtuelles pour simuler des objets connectés  
+- Analyse du trafic réseau (via **Scapy**, **Suricata** ou **Wireshark**)  
+- Détection d’anomalies : connexions inhabituelles, trafic vers IP douteuses, suractivité réseau  
+- Isolement automatique de l’appareil compromis (via pare-feu ou VLAN)  
+- Optionnel : tableau de bord web affichant les alertes en temps réel
+
+### 🧠 Valeur ajoutée
+- Sujet d’actualité : sécurité des objets connectés  
+- Allie réseau, cybersécurité et automatisation  
+- Montre la capacité à intégrer des outils open-source dans un prototype fonctionnel
+
+### 💪 Niveau de difficulté
+🟥 Avancé — bonnes connaissances en réseau et scripting nécessaires, mais réalisable avec motivation et planification
 
 ---
 
-### 🧾 Author
+## 🔹 Idée 5 — Plateforme de sensibilisation au phishing
+
+### 🎯 Thème
+Sécurité humaine / Sensibilisation & formation
+
+### 🧩 Problématique
+Comment aider les employés d’une entreprise à reconnaître les tentatives de phishing à travers une plateforme de simulation contrôlée et éducative ?
+
+### 💡 Objectif
+Créer une **plateforme interne de formation** permettant :
+- d’envoyer de faux e-mails de phishing,  
+- d’observer les réactions (clics, saisies, signalements),  
+- d’analyser les résultats,  
+- et de proposer des conseils ou mini-quizz de sensibilisation.
+
+### ⚙️ Mise en œuvre
+- **Backend :** Node.js ou Flask  
+- **Frontend :** tableau de bord simple (HTML/React)  
+- Envoi d’e-mails simulés à des comptes de test  
+- Suivi des clics et des interactions  
+- Génération de statistiques et de recommandations  
+- Option : quiz interactif à la fin de chaque campagne
+
+### 🧠 Valeur ajoutée
+- Projet concret, éthique et utile pour les entreprises  
+- Allie technique, interface utilisateur et pédagogie  
+- Résultat exploitable pour la formation continue
+
+### 💪 Niveau de difficulté
+🟨 Moyen — principalement du développement web et de la logique applicative, avec notions de mail (SMTP)
+
+---
+
+## 🧭 Tableau récapitulatif
+
+| # | Titre | Domaine | Complexité | Type de démo | Compétences clés |
+|---|--------|----------|-------------|---------------|------------------|
+| 2 | Mini-plateforme de pentesting | Web / Ethical Hacking | 🟧 Moyen+ | Web (attaques & correctifs) | OWASP, Node/Python, frontend |
+| 3 | IDS & Isolation IoT | Réseau / IoT | 🟥 Avancé | Dashboard temps réel | Réseaux, Scapy/Suricata, automatisation |
+| 5 | Plateforme anti-phishing | Sensibilisation / Éducation | 🟨 Moyen | Email + dashboard | Node/Python, SMTP, UX |
+
+---
+
+### ✍️ Auteur
 **Saad ZEBIRI**  
-Bachelor 3 – IT Student, EPHEC Louvain-la-Neuve  
-**Theme:** Cybersecurity & Applied Security Engineering  
-**Year:** 2025
+Étudiant en 3e année – Bachelier en Informatique, EPHEC Louvain-la-Neuve  
+**Thématique :** Cybersécurité & Sécurité appliquée  
+**Année :** 2025
 
 ---
 
-> _These ideas are open for refinement based on supervisor feedback.  
-> Each can evolve into a complete TFE with theoretical analysis, methodology, and practical demonstration._
+> _Ces idées sont ouvertes à l’adaptation selon les retours du promoteur.  
+> Chacune peut être développée en TFE complet avec analyse théorique, méthodologie et démonstration pratique._
